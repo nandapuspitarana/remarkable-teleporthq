@@ -9,8 +9,8 @@ const Home = (props) => {
     <>
       <div className="home-container">
         <Head>
-          <title>Remarkable template</title>
-          <meta property="og:title" content="Remarkable template" />
+          <title>Pengaruh.in</title>
+          <meta property="og:title" content="pengaruh" />
         </Head>
         <div className="home-navbar">
           <header data-thq="thq-navbar" className="home-navbar-interactive">
@@ -46,11 +46,11 @@ const Home = (props) => {
             <div data-thq="thq-mobile-menu" className="home-mobile-menu">
               <div className="home-top">
                 <div className="home-branding1">
-                  <span className="home-text04">Remarkable</span>
+                  <span className="home-text04">Pengaruh</span>
                   <svg viewBox="0 0 1024 1024" className="home-icon02">
                     <path d="M128 128h768v768h-768z"></path>
                   </svg>
-                  <span className="home-text05">Remarkable</span>
+                  <span className="home-text05">Pengaruh</span>
                 </div>
                 <div data-thq="thq-close-menu" className="home-menu-close">
                   <svg viewBox="0 0 1024 1024" className="home-icon04">
@@ -208,7 +208,7 @@ const Home = (props) => {
               <div className="partner-container">
                 <img
                   alt="image"
-                  src="/meditech-200h.png"
+                  src="/realco.png"
                   className="home-image04 partner-image"
                 />
               </div>
@@ -233,7 +233,7 @@ const Home = (props) => {
               <div className="partner-container">
                 <img
                   alt="image"
-                  src="/hellomarketer-200h.png"
+                  src="/astra.png"
                   className="home-image07 partner-image"
                 />
               </div>
@@ -1116,7 +1116,7 @@ const Home = (props) => {
             flex-direction: column;
           }
           .home-image07 {
-            width: 100px;
+            width: 150px;
             height: auto;
           }
           .home-image08 {

@@ -52,8 +52,8 @@ const Branding = (props) => {
 }
 
 Branding.defaultProps = {
-  text: 'Remarkable',
-  text1: 'Remarkable',
+  text: 'Pengaruh',
+  text1: 'Growth Hack Engineer',
 }
 
 Branding.propTypes = {

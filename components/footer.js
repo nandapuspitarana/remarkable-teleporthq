@@ -198,17 +198,17 @@ const Footer = (props) => {
 }
 
 Footer.defaultProps = {
-  text5: 'Contact',
-  text9: 'Facebook',
-  text1: 'Training\n',
   copyright: '©2022 Product Calgary. All Rights Reserved.',
   imageAlt: 'image',
   text: 'About',
   text2:
-    'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliquat enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi.',
+    'Jika Anda ingin memberikan pengaruh besar pada bisnis Anda dengan sentuhan teknologi, hubungi kami hari ini. Kami siap membantu Anda mewujudkan visi Anda.',
   imageSrc: '/group%201639.svg',
+  text5: 'Contact',
+  text9: 'Facebook',
+  text1: 'Training\n',
+  text11: 'nanda@pengaruh.in',
   text3: 'Membership',
-  text11: 'office@remarkable.template',
   text8: 'Twitter',
   text4: 'Blog',
   text6: 'Linkedin',
