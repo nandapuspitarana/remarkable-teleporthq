@@ -633,9 +633,12 @@ const Home = (props) => {
               terbaik.
             </p>
           </div>
-          <button type="button" className="button">
-            Hubungi Kami
-          </button>
+          <a href="https://tally.so/r/wblvd2" className="home-link6 button">
+            <span>
+              <span>Hubungi Kami</span>
+              <br></br>
+            </span>
+          </a>
           <form
             action="https://formsubmit.co/nandarefansya@gmail.com"
             method="POST"
