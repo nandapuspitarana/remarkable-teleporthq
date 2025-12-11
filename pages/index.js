@@ -642,7 +642,7 @@ const Home = (props) => {
           <form
             action="https://formsubmit.co/nandarefansya@gmail.com"
             method="POST"
-            enctype="application/x-www-form-urlencoded"
+            encType="application/x-www-form-urlencoded"
             className="home-form"
           ></form>
         </section>
