@@ -1,0 +1,9 @@
+services:
+  web:
+    build: .
+    image: remarkable-static:latest
+    container_name: remarkable-static
+    ports:
+      - "3000:80"
+    restart: unless-stopped
+
