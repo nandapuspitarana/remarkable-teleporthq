@@ -274,29 +274,15 @@ const Home = (props) => {
               <div className="partner-container">
                 <img
                   alt="image"
-                  src="/group%202108.svg"
-                  className="partner-image"
+                  src="/realco.png"
+                  className="home-image04 partner-image"
                 />
               </div>
               <div className="partner-container">
                 <img
                   alt="image"
-                  src="/group%202111.svg"
-                  className="partner-image"
-                />
-              </div>
-              <div className="partner-container">
-                <img
-                  alt="image"
-                  src="/vector%5B5%5D.svg"
-                  className="partner-image"
-                />
-              </div>
-              <div className="partner-container">
-                <img
-                  alt="image"
-                  src="/vector%5B4%5D.svg"
-                  className="partner-image"
+                  src="/permata%20residence%20bogor-200h.png"
+                  className="home-image05 partner-image"
                 />
               </div>
             </div>
@@ -304,29 +290,16 @@ const Home = (props) => {
               <div className="partner-container">
                 <img
                   alt="image"
-                  src="/vector%5B1%5D.svg"
+                  src="/biocalci-200h.png"
                   className="partner-image"
+                  style={{ width: '120px' }}
                 />
               </div>
               <div className="partner-container">
                 <img
                   alt="image"
-                  src="/vector%5B3%5D.svg"
-                  className="partner-image"
-                />
-              </div>
-              <div className="partner-container">
-                <img
-                  alt="image"
-                  src="/vector%5B4%5D.svg"
-                  className="partner-image"
-                />
-              </div>
-              <div className="partner-container">
-                <img
-                  alt="image"
-                  src="/group%202107.svg"
-                  className="partner-image"
+                  src="/astra.png"
+                  className="home-image07 partner-image"
                 />
               </div>
             </div>
@@ -334,29 +307,15 @@ const Home = (props) => {
               <div className="partner-container">
                 <img
                   alt="image"
-                  src="/group%202111.svg"
-                  className="partner-image"
+                  src="/dusun%20bedugul-200h.png"
+                  className="home-image08 partner-image"
                 />
               </div>
               <div className="partner-container">
                 <img
                   alt="image"
-                  src="/group%202108.svg"
-                  className="partner-image"
-                />
-              </div>
-              <div className="partner-container">
-                <img
-                  alt="image"
-                  src="/group%202110.svg"
-                  className="partner-image"
-                />
-              </div>
-              <div className="partner-container">
-                <img
-                  alt="image"
-                  src="/vector%5B1%5D.svg"
-                  className="partner-image"
+                  src="/ssd-200h.png"
+                  className="home-image09 partner-image"
                 />
               </div>
             </div>
@@ -364,22 +323,15 @@ const Home = (props) => {
               <div className="partner-container">
                 <img
                   alt="image"
-                  src="/vector%5B2%5D.svg"
-                  className="partner-image"
+                  src="/bintang%20pelajar-200h.jpeg"
+                  className="home-image10 partner-image"
                 />
               </div>
               <div className="partner-container">
                 <img
                   alt="image"
-                  src="/vector%5B3%5D.svg"
-                  className="partner-image"
-                />
-              </div>
-              <div className="partner-container">
-                <img
-                  alt="image"
-                  src="/vector%5B4%5D.svg"
-                  className="partner-image"
+                  src="/berkah%20gemilang-200h.png"
+                  className="home-image11 partner-image"
                 />
               </div>
             </div>
@@ -1923,6 +1875,16 @@ const Home = (props) => {
             .home-text18 {
               max-width: 100%;
               text-align: center;
+            }
+            .home-partners-mobile .partner-container {
+              width: auto;
+              height: auto;
+              border: none;
+              padding: 10px;
+            }
+            .home-partners-mobile .partner-image {
+              height: auto;
+              object-fit: contain;
             }
           }
           @media (max-width: 479px) {

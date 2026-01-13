@@ -1,7 +1,7 @@
 services:
   web:
     build: .
-    image: remarkable-static:latest
+    image: remarkable-static:v1.0.0
     container_name: remarkable-static
     ports:
       - "3000:80"
